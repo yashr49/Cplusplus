@@ -281,4 +281,61 @@ void beefmake(std::string string1, std::string string2)
 //   std::cout << ::num << '\n';
 // }
 
+
+
+/ banking system project:
+//  Requirements of banking system
+//  1) cash withdrawal
+//  2) cash deposit
+//  3) accont formation
+//  First name
+//  last  name
+//  nationaliy
+//  money to be deposit
+//  4) balence __check_facet
+//  5) close  account
+// void cash_withdrawal();
+// int cash_deposit();
+// int account_info();
+// void balence_check();
+// void close_accounnt();
+
+// double number = 0;
+
+// int cash_deposit()
+// {
+//   double deposit_amount;
+
+//   std::cout << "Welcome to Citi bank\n";
+//   std::cout << "enter amount to be deposited: ";
+
+//   std::cin >> deposit_amount;
+
+//   if (deposit_amount < 5000.0)
+//   {
+//     std::cout << "Min. amt should be greater than 5000, sorry! Balance is unchanged.\n";
+//     std::cout << "Your current balance remains: " << ::number << "\n";
+//   }
+//   else
+//   {
+//     ::number += deposit_amount;
+
+//     std::cout << "Your Amount (" << deposit_amount << ") is successfully deposited.\n";
+//   }
+//   return 0;
+// }
+
+// void cash_withdrawal()
+// {
+//   std::cout << "\n--- CASH WITHDRAWAL (Balance Check) ---\n";
+//   std::cout << "Your current balance is: " << ::number << "\n";
+// }
+
+// int main()
+// {
+//   cash_deposit();
+//   cash_withdrawal();
+//   return 0;
+// }
+
 //
